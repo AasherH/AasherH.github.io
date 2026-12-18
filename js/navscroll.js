@@ -5,7 +5,6 @@ function selectElementByClass(className) {
 //const all_entries = document.querySelectorAll('section');
 const short_entries = [
   selectElementByClass('home'),
-  selectElementByClass('news'),
   selectElementByClass('honor'),
 ];
 const long_entries = [
@@ -14,7 +13,6 @@ const long_entries = [
 
 const navItems = {
   home: selectElementByClass('home_nav'),
-  news: selectElementByClass('news_nav'),
   research: selectElementByClass('research_nav'),
   honor: selectElementByClass('honor_nav'),
 };
