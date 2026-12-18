@@ -9,21 +9,15 @@
   <title>Asher Hancock</title>
   <link rel="icon" type="image/png" href="images/astronaut.ico">
   <link href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600,700,400italic&display=swap" rel="stylesheet">
-  <link href="css/modern.css?v=8" rel="stylesheet">
+  <link href="css/modern.css?v=9" rel="stylesheet">
   <script src="js/gtag.js"></script>
 </head>
 
 <body>
-<div class="space-bg" aria-hidden="true">
-  <div class="stars"></div>
-  <div class="system sys-a"><span class="orbit o1"></span><span class="orbit o2"></span><span class="orbit o3"></span><span class="sun"></span></div>
-  <div class="system sys-b"><span class="orbit o1"></span><span class="orbit o2"></span><span class="orbit o3"></span><span class="sun"></span></div>
-  <div class="system sys-c"><span class="orbit o1"></span><span class="orbit o2"></span></div>
-</div>
 <main class="page-shell">
 
   <section class="home hero-card" id="home">
-    <img class="profile-photo" src="images/Teaching-02-Mid-Lecture-Enhanced.jpg" alt="Asher Hancock gesturing while teaching Introduction to Robotics at Princeton">
+    <img class="profile-photo" src="images/Teaching-02-Mid-Lecture-Enhanced.jpg" width="800" height="1000" alt="Asher Hancock gesturing while teaching Introduction to Robotics at Princeton">
     <div class="hero-copy">
       <p class="eyebrow">Robotics &bull; Machine Learning &bull; Foundation Models</p>
       <h1 class="site-title">Asher Hancock</h1>
@@ -40,14 +34,25 @@
     </div>
   </section>
 
-  <nav id="navbar_outer">
+  <nav id="navbar_outer" aria-label="Homepage sections">
     <ul id="navbar">
       <li><a class="home_nav active" href="#home" onclick="make_active('home')">Home</a></li>
+      <li><a class="news_nav" href="#news" onclick="make_active('news')">News</a></li>
       <li><a class="research_nav" href="#research" onclick="make_active('research')">Publications</a></li>
       <li><a class="honor_nav" href="#honor" onclick="make_active('honor')">Honors</a></li>
       <li><a href="data/CV_AsherHancock.pdf" target="_blank">CV</a></li>
     </ul>
   </nav>
+
+  <section class="news content-section" id="news">
+    <h2>News</h2>
+    <ul class="dated-list">
+      <li>
+        <span class="date">Fall 2026</span>
+        <span>I gave a lecture on <a href="https://www.youtube.com/watch?v=pCOfEgPaIts">vision-language-action models</a> in Princeton’s Introduction to Robotics course.</span>
+      </li>
+    </ul>
+  </section>
 
   <section class="research content-section" id="research">
     <h2>Publications</h2>
@@ -199,7 +204,7 @@
   </footer>
 
 </main>
-<script src="js/navscroll.js"></script>
+<script src="js/navscroll.js?v=2"></script>
 </body>
 
 </html>
